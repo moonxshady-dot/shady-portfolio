@@ -1,0 +1,120 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title> SHADY | Software Tester</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;color:#172033;background:#fff;line-height:1.7}
+header{padding:20px 8%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #eee}
+.logo{font-size:25px;font-weight:bold;color:#2457d6}
+nav a{margin-left:15px;text-decoration:none;color:#333;font-size:14px}
+.hero{padding:90px 8%;background:#f3f6fc}
+.hero h1{font-size:52px;margin:10px 0;color:#172033}
+.hero h1 span{color:#2457d6}
+.hero p{font-size:18px;color:#647084;max-width:650px}
+.btn{display:inline-block;background:#2457d6;color:white;padding:12px 22px;border-radius:7px;text-decoration:none;margin-top:15px}
+section{padding:65px 8%}
+h2{font-size:30px;color:#172033}
+.subtitle{color:#2457d6;font-weight:bold;text-transform:uppercase;letter-spacing:2px}
+.card{padding:25px;border:1px solid #e4e9f2;border-radius:12px;margin:15px 0;background:white}
+.card p{color:#647084}
+.tags span{display:inline-block;background:#edf2ff;color:#2457d6;padding:6px 12px;border-radius:20px;margin:5px;font-size:13px}
+.soft{background:#f5f7fb}
+.contact a{color:#2457d6;text-decoration:none}
+footer{text-align:center;padding:25px;background:#172033;color:white}
+@media(max-width:600px){
+header{display:block}
+nav{margin-top:12px}
+nav a{margin:0 10px 0 0}
+.hero h1{font-size:40px}
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo"> [github.com/moonxshady-dot/shady-portfolio/settings](https://github.com/moonxshady-dot/shady-portfolio/settings)
+SHADY</div>
+<nav>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#project">Project</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<div class="hero">
+<p class="subtitle">Aspiring Software Tester</p>
+<h1>Hi, I'm <span>SHADY.</span></h1>
+<p>B.Com Graduate | AI Tools Enthusiast</p>
+<p>I'm interested in Software Testing, Quality Assurance and AI tools. I'm building my skills to start my career in the IT industry.</p>
+<a class="btn" href="#contact">Contact Me</a>
+</div>
+
+<section id="about">
+<p class="subtitle">About Me</p>
+<h2>Who Am I?</h2>
+<p>I am a B.Com graduate from Annai Velankanni Arts and Science College. I am interested in starting my career in Software Testing. I enjoy learning about technology, exploring AI tools and understanding websites from a user's perspective.</p>
+</section>
+
+<section class="soft" id="skills">
+<p class="subtitle">My Skills</p>
+<h2>Skills & Learning</h2>
+<div class="card">
+<h3>Software Testing</h3>
+<div class="tags">
+<span>Testing Fundamentals</span>
+<span>Quality Assurance Concepts</span>
+<span>Website Review</span>
+</div>
+</div>
+<div class="card">
+<h3>AI & Digital Tools</h3>
+<div class="tags">
+<span>ChatGPT</span>
+<span>AI-assisted Feedback</span>
+<span>Online Research</span>
+</div>
+</div>
+<p>These are my current learning areas and interests.</p>
+</section>
+
+<section id="project">
+<p class="subtitle">My Work</p>
+<h2>Project</h2>
+<div class="card">
+<h3>Cabana Event Venue</h3>
+<p><b>Role:</b> Client Research + Website</p>
+<p>Contributed to client research and website-related work, using ChatGPT and AI-assisted feedback to support the process.</p>
+</div>
+</section>
+
+<section class="soft" id="education">
+<p class="subtitle">Education</p>
+<h2>Academic Background</h2>
+<div class="card">
+<h3>Bachelor of Commerce (B.Com)</h3>
+<p>Annai Velankanni Arts and Science College</p>
+<p>2022 – 2025</p>
+</div>
+</section>
+
+<section id="contact" class="contact">
+<p class="subtitle">Get In Touch</p>
+<h2>Contact Me</h2>
+<div class="card">
+<p><b>Email:</b> <a href="mailto:ukesh.mani007@gmail.com">ukesh.mani007@gmail.com</a></p>
+<p><b>WhatsApp:</b> <a href="https://wa.me/917904199423">+91 79041 99423</a></p>
+<p><b>Location:</b> Tamil Nadu, India</p>
+</div>
+</section>
+
+<footer>
+<p>© 2026 SHADY | Personal Portfolio</p>
+</footer>
+
+</body>
+</html>
